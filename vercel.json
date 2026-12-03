@@ -1,0 +1,10 @@
+{
+  "buildCommand": "bash scripts/vercel_build.sh",
+  "outputDirectory": "01_APLICATIVO_CLIENTE/build/web",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
