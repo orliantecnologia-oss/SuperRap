@@ -1,0 +1,82 @@
+name: superrap_smart_market
+description: "SuperRap Smart Market — Plataforma de compras recorrentes inteligentes para redes de supermercados."
+publish_to: 'none'
+version: 3.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  dio: ^5.9.0
+  flutter_riverpod: ^2.6.1
+  flutter_secure_storage: ^9.2.4
+  flutter_svg: ^2.1.0
+  go_router: ^15.1.2
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  lucide_icons_flutter: ^3.1.9
+  package_info_plus: ^8.3.0
+  shared_preferences: ^2.5.3
+  skeletonizer: ^2.0.1
+  image_picker: ^1.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+  flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.4.6
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/editorial/
+    - assets/images/products/
+    - assets/images/categories/
+    - assets/icon/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-400.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-500.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-600.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-700.ttf
+          weight: 700
+        - asset: assets/fonts/Inter-800.ttf
+          weight: 800
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  web:
+    generate: true
+    image_path: "assets/icon/icon_master.png"
+    background_color: "#126B3A"
+    theme_color: "#19A957"
+  image_path: "assets/icon/icon_master.png"
+  min_sdk_android: 24
+  adaptive_icon_background: "#126B3A"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+  adaptive_icon_monochrome: "assets/icon/icon_monochrome.png"
+
+flutter_native_splash:
+  color: "#126B3A"
+  color_dark: "#0B120E"
+  image: "assets/icon/icon_foreground.png"
+  android_12:
+    color: "#126B3A"
+    color_dark: "#0B120E"
+    image: "assets/icon/icon_foreground.png"
+    icon_background_color: "#126B3A"
+    icon_background_color_dark: "#0B120E"
+  web: true

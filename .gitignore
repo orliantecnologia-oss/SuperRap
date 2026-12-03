@@ -1,0 +1,25 @@
+# Flutter / Dart build & tooling
+.dart_tool/
+build/
+**/build/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# Compiled binaries & secrets
+APKS_COMPILADOS/
+*.apk
+*.aab
+*.ipa
+.env
+*.jks
+*.keystore
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
